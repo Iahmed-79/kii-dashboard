@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<title>KII Monitoring Dashboard</title>
+<!-- This page only opens the dashboard. Interview data stays in the Google Sheet. Never add names or phone numbers here: this page is public. -->
+<style>
+  body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: #f3f7f8; color: #333; font: 17px/1.55 Outfit, "Segoe UI", system-ui, sans-serif; }
+  main { max-width: 34rem; padding: 32px 24px; }
+  h1 { margin: 0 0 12px; color: #00667d; font-size: 30px; line-height: 1.2; }
+  p { margin: 0 0 20px; }
+  a { display: inline-block; padding: 12px 20px; border-radius: 6px; background: #00667d; color: #fff; font-weight: 600; text-decoration: none; }
+  a:hover { background: #004c5e; }
+  a:focus-visible { outline: 3px solid #333; outline-offset: 3px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>KII Monitoring Dashboard</h1>
+  <p>Opening the dashboard. Sign in with the Google account that was given access.</p>
+  <a id="go" href="https://script.google.com/macros/s/AKfycbz5c98UgXj_9o-Axlyr30ojlCRubyBIcddZzIV2JCZDzoMPM5na903dwJG5JvzwiGMX/exec">Open the dashboard</a>
+</main>
+<script>location.replace(document.getElementById('go').href);</script>
+</body>
+</html>
